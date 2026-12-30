@@ -25,7 +25,8 @@ runs:
   steps:
     - name: Install dependencies
       run: |
-        curl -L https://github.com/a7ex/xcresultparser/releases/download/1.8.3/xcresultparser.zip -o xcresultparser.zip
+        BASE_URL="https://github.com/a7ex/xcresultparser/releases/download"
+        curl -L "${BASE_URL}/1.8.3/xcresultparser.zip" -o xcresultparser.zip
         unzip xcresultparser.zip
         chmod +x product/xcresultparser
         sudo mv product/xcresultparser /usr/local/bin/
